@@ -8,8 +8,8 @@ Every change is a pull request that the repository owner reviews and merges. CI 
 Build `sv-pack` and `sv-index` from the public Sylvode repository:
 
 ```bash
-cargo install --git https://github.com/openprx/sylvode --locked sv-package   # provides sv-pack
-cargo install --git https://github.com/openprx/sylvode --locked sv-index
+cargo install --git https://github.com/sylvode/sylvode --locked sv-package   # provides sv-pack
+cargo install --git https://github.com/sylvode/sylvode --locked sv-index
 ```
 
 Use the revision pinned in `.github/workflows/pr.yml` (`--rev <commit>`) if you want exactly what

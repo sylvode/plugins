@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # Full commit of openprx/sylvode that provides the `sv-index` crate. Keep equal to pr.yml.
+  # Full commit of sylvode/sylvode that provides the `sv-index` crate. Keep equal to pr.yml.
   SV_INDEX_REV: 3c45fbde3d64820ec2d5e885e013eefbd36732b0
   # Must match rust-toolchain.toml at SV_INDEX_REV.
   RUST_TOOLCHAIN: "1.97.1"
@@ -47,7 +47,7 @@ jobs:
         if: steps.cache.outputs.cache-hit != 'true'
         run: |
           rustup toolchain install "$RUST_TOOLCHAIN" --profile minimal
-          cargo "+$RUST_TOOLCHAIN" install --git https://github.com/openprx/sylvode \
+          cargo "+$RUST_TOOLCHAIN" install --git https://github.com/sylvode/sylvode \
             --rev "$SV_INDEX_REV" --locked --root "$RUNNER_TEMP/sv-index" sv-index
 
       - name: sv-index check (all versions)

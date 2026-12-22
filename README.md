@@ -1,13 +1,13 @@
 # Sylvode plugin index
 
-The public index of installable [Sylvode](https://github.com/openprx/sylvode) packages: plugins,
+The public index of installable [Sylvode](https://github.com/sylvode/sylvode) packages: plugins,
 form templates and layout packages (`sv.package.v1`). The repository holds only metadata and
 images. Package files (`.svpkg`) are hosted by their publishers and are never committed here.
 
 ## How Sylvode uses it
 
 A Sylvode server reads one file, `index.json`
-(`https://raw.githubusercontent.com/openprx/sylvode-plugins/main/index.json`), refreshes it on a
+(`https://raw.githubusercontent.com/sylvode/plugins/main/index.json`), refreshes it on a
 schedule and shows it in the console under Market > Public. Nothing is installed automatically:
 
 1. An admin picks a version and chooses Import. Sylvode downloads the package from the publisher's
